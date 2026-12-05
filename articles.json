@@ -1,5 +1,86 @@
 [
  {
+  "id": "W7242613228",
+  "title": "Time will tell: An argument and roadmap for longitudinal consumer research",
+  "journal": "Journal of Consumer Psychology",
+  "date": "2026-12-04",
+  "abstract": "Consumer behavior research most commonly identifies proximal cause‐and‐effect relationships through tightly controlled, single‐time‐point experiments. Even though many important consumer phenomena only unfold over time (e.g., habit formation, goal maintenance, shared financial decisions in close relationships), longitudinal studies remain relatively uncommon. We argue for a greater emphasis on longitudinal methods in consumer research and provide a roadmap for incorporating such approaches. Longitudinal designs can bridge the gap between demonstrating “efficacy” (what can work in a single lab experiment) and “effectiveness” (what reliably works over time in the real world), increasing the impact of our work. Longitudinal data reveal dynamics invisible in single‐time‐point studies, strengthening both theory development and practical application. We outline key empirical approaches, discuss common challenges (e.g., attrition, non‐compliance), and offer practical guidance for conducting longitudinal studies with both primary and secondary data. Finally, we suggest changes to journal policies and PhD training that could encourage broader publication success. Overall, we position longitudinal research not as a replacement for existing methods, but as a critical complement for understanding whether—and how—the phenomena and theories we study translate to real‐world settings over time.",
+  "url": "https://doi.org/10.1002/jcpy.70051",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
+  "id": "W2483218379",
+  "title": "EXPRESS: Ratings-Informed Probit for Predicting Cannibalization",
+  "journal": "Journal of Marketing",
+  "date": "2026-12-03",
+  "abstract": "When firms develop new products, they must assess not only demand, but also whether a new offering will cannibalize existing products in the portfolio. Choice-based conjoint analysis is widely used for new product forecasting, but some attributes, such as product styling or brand concept, are too complex to decompose into a small set of standard conjoint attributes. This paper proposes a ratings-informed probit model for incorporating such complex attributes into conjoint analysis. The approach supplements conjoint choice tasks with concept appeal ratings and uses the correlations in those ratings to inform the covariance structure of a heterogeneous multinomial probit model. The method is theoretically motivated, scalable to large concept sets, and can be implemented even when ratings and choice data are collected from different respondent samples. Across three empirical applications, the model substantially improves source-of-share and substitution predictions relative to benchmark models. The approach provides managers with a practical tool for screening product concepts and anticipating cannibalization within the product line.",
+  "url": "https://doi.org/10.1177/00222429261515645",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
+  "id": "W7147458877",
+  "title": "EXPRESS: Marketing to Machines: How AI Agents Respond to Promotional Cues",
+  "journal": "Journal of Interactive Marketing",
+  "date": "2026-12-03",
+  "abstract": "As AI agents make purchasing decisions on behalf of consumers, how do they respond to promotional cues embedded in e-commerce environments? We examine AI agents’ responses to seven promotional cues—assurance, scarcity, strike-through pricing, countdown timers, social proof, vouchers, and bundles—across visual storefronts and structured product feeds. Using the Agentyx simulation environment, we conduct repeated choice experiments with six AI models across eight product categories while varying promotional cues, price, ratings, review counts, product identity, and presentation position. The results reveal heterogeneity across models, product categories, cues, and modalities, with some shopping-objective sensitivity. Visually presented promotional cues predominantly reduced selection probabilities, whereas the same cues presented as structured text produced more differentiated and often more positive effects, particularly for social proof. Product location influenced choice, with agents favoring products positioned in the upper part of visual grids or earlier in structured lists. By contrast, informational attributes produced more consistent effects across models and modalities: lower prices, higher ratings, and larger review counts were associated with greater selection probabilities. The findings conceptualize AI agents as a distinct target of commercial influence and demonstrate the value of an adaptive research environment for evaluating promotional effectiveness as models, interfaces, and agentic-commerce infrastructures evolve.",
+  "url": "https://doi.org/10.1177/10949968261516477",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
+  "id": "W7242415779",
+  "title": "EXPRESS: I Liked It Before It Was Cool: When and Why Consumers Signal Early Adoption of Popular Products",
+  "journal": "Journal of Marketing",
+  "date": "2026-12-03",
+  "abstract": "Nine studies demonstrate that, once a product gains popularity, its early adopters become especially motivated to spread word of mouth (WOM) about it when doing so allows them to communicate their adoption timing to others. We find that this phenomenon, which we term “early adoption signaling,” is driven by an expectation that this form of WOM will allow early adopters to differentiate themselves from later adopters, thereby signaling both coolness and expertise. However, early adopters are partially miscalibrated: Although signaling early adoption does increase perceptions of the communicator’s expertise, it does not increase perceptions of the communicator’s coolness. Despite this partial miscalibration, we find that word of mouth that includes a mention of early adoption is effective at increasing subsequent product interest from others, which is driven by enhanced perceptions of the communicator’s expertise. In addition to documenting that early adoption signaling occurs naturally in unconstrained WOM (with both secondary data analyses and controlled experimental designs), we identify a strategy that firms can use to encourage this persuasive form of WOM, by communicating consumers’ early adopter status directly to them in marketer-driven messages.",
+  "url": "https://doi.org/10.1177/00222429261515693",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
+  "id": "W7242422794",
+  "title": "The [A.I].-I.D.E.A. Tradeoff Model for Human-Gen AI Creative Advertising Campaign Development",
+  "journal": "Journal of Advertising",
+  "date": "2026-12-03",
+  "abstract": "Advertising campaign development requires coordination across research, strategy, creative production, media, and evaluation. Generative AI (GenAI) has entered these activities, creating new opportunities and tensions in how campaigns are developed. We examine how the campaign process changes in the GenAI era and introduce the [A.I]-I.D.E.A. tradeoff model. The model acknowledges A-Audit and I-Insight as upstream planning stages and focuses on four stages of creative campaign development: I-Ideate, D-Delegate, E-Engineer, and A-Assess. Across these stages, we identify four tensions: human ideation versus algorithmic iteration; speed versus craft; personalization versus coherence; and efficiency versus brand equity. We argue that GenAI reshapes campaign development in three interrelated ways. First, GenAI reconfigures creative campaign development as a more recursively interconnected, cross-stage process in which generation, refinement, adaptation, and evaluation increasingly occur within compressed workflows. Second, GenAI redistributes creative authority across human decision makers and AI systems by changing who generates, selects, modifies, approves, and deploys creative work. Third, GenAI transforms assessment from a downstream activity into an embedded governance function that continuously feeds performance and evaluative signals back into ideation, execution, personalization, and deployment. The framework offers theoretical insights, practical considerations, and directions for future research on advertising creativity, human–GenAI collaboration, and campaign development.",
+  "url": "https://doi.org/10.1080/00913367.2026.2760243",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
+  "id": "W7242426646",
+  "title": "EXPRESS: Effects of Provider Age and Attractiveness on Commercial Outcomes in Consumer-to-Consumer Markets",
+  "journal": "Journal of Marketing",
+  "date": "2026-12-03",
+  "abstract": "Older adults constitute a market segment that is growing in both demographic size and economic influence. However, they are often portrayed negatively in both media coverage and existing research, which focus on the undesirable characteristics and outcomes of aging. Such adverse portrayals contrast sharply with the positive contributions actually made by older adults in the consumer-to-consumer (C2C) economy. To understand this apparent discrepancy, this research investigates inferences about older people in C2C contexts, and their effect on commercial outcomes. Building on research on motivational changes over the lifespan and social inference-making about others’ motivations, the authors posit that observers infer older (vs. younger) adults as having greater intrinsic motivation, contingent on the individual not being unattractive. The authors then leverage computer vision techniques to analyze a large-scale dataset of fundraisers and outcomes on a popular crowdfunding website, and find that older (vs. younger) project initiators, of average or higher attractiveness, are indeed more successful at fundraising. Two controlled studies then demonstrate the role of intrinsic motivation inferences in driving positive commercial outcomes. These findings contribute to a more nuanced understanding of age-related inferences and offer actionable insights for older adults participating in C2C markets, platform designers, and marketers.",
+  "url": "https://doi.org/10.1177/00222429261516408",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
+  "id": "W7242435296",
+  "title": "EXPRESS: Keep It Real! Influencer Authenticity and Consumer Engagement",
+  "journal": "Journal of Marketing",
+  "date": "2026-12-03",
+  "abstract": "Influencer authenticity is a fundamental principle that governs the effectiveness of influencer marketing. However, its empirical impact on campaign outcomes and the underlying mechanisms driving this effect remain largely underexplored in academic research. This study examines the effect of influencer authenticity on consumer engagement with sponsored posts, investigates the mechanism at play, and identifies boundary conditions that influence the strength of this relationship. Utilizing a multi-method approach comprising two field studies and two controlled experiments across multiple platforms, including Little Red Book, Instagram, and Douyin, the authors reveal a positive effect of influencer authenticity on consumer engagement with sponsored posts. This positive impact is primarily driven by a reduction in consumers’ persuasion knowledge. Furthermore, by considering one source-based cue and two message-based cues, we demonstrate that an influencer’s follower size can enhance the effect of their authenticity on consumer engagement, while a commercial goal and an other-focused tone in the sponsored post can diminish it. These findings contribute to the existing literature on influencer marketing and authenticity, offering novel insights for marketers regarding influencer selection and content strategy.",
+  "url": "https://doi.org/10.1177/00222429261515700",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
+  "id": "W7242449022",
+  "title": "EXPRESS: More than Matchmakers: How Do Influencer Management Systems Affect Content?",
+  "journal": "Journal of Marketing Research",
+  "date": "2026-12-03",
+  "abstract": "Influencer management systems (IMSs) have become essential tools for advertisers to reduce search frictions when identifying and selecting influencers, yet little is known about how these systems shape the content influencers produce. We construct a novel dataset of influencer content from top gaming channels on YouTube and examine a natural experiment created by the introduction of an IMS on a major digital game distribution platform. Our identification strategy exploits influencers’ varying levels of exposure to the IMS. We find that the IMS leads to a significant increase in content volume and a marginally significant increase in production effort. The increase in content volume is assortative: larger influencers expand their coverage of larger games, whereas smaller influencers expand their coverage of smaller games. However, these efficiency gains are accompanied by a reduction in content diversity, both within and across influencers. We further document that aggregate audience engagement, measured by the total number of comments, increases, and that influencers shift their non-IMS-managed content toward niche genres. We discuss the implications for platforms, influencers, and advertisers.",
+  "url": "https://doi.org/10.1177/00222437261516482",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
+  "id": "W7242573861",
+  "title": "How does humor affect the consumer‐brand relationship lifecycle?",
+  "journal": "Journal of Consumer Psychology",
+  "date": "2026-12-03",
+  "abstract": "Humor appeals are classic marketing tools. Research on humor's effect on consumers largely has focused on ad‐specific effects (e.g., attention, recall, emotions, brand attitudes). The current review takes a different approach, one focused on relationships. We analyze humor's influence on the consumer‐brand relationship as a function of relationship phase. In the awareness phase, humor can build brand recognition and lead to brands being anthropomorphized. In the growth phase, humor increases positive affect and leads to inferences of similarity and mutual liking. In the commitment phase, humor fosters upward spirals of intimacy. In the dissolution phase, humor can help brands recover from minor transgressions or help stem the slow fade of relationship closeness through catalyzing self‐expansion. There are downsides to the use of humor, to be sure, which also differ by relationship phase. On balance, though, the use of humor in marketing communications has widespread appeal and therefore can be a powerful tool to initiate and develop consumer‐brand relationships.",
+  "url": "https://doi.org/10.1002/jcpy.70045",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
   "id": "W7242228871",
   "title": "The Nature and Evolution of Organizational Frontlines Research: From Frontline Action Toward Frontline Organizing",
   "journal": "Journal of Service Research",
@@ -16,6 +97,24 @@
   "abstract": "",
   "url": "https://doi.org/10.1016/j.ijresmar.2026.11.004",
   "first_seen": "2026-12-03T05:59:48Z"
+ },
+ {
+  "id": "W7239571046",
+  "title": "Same, same, but funny: Alleviating consumer concerns about copycatting through self-deprecating humor",
+  "journal": "International Journal of Research in Marketing",
+  "date": "2026-12-01",
+  "abstract": "",
+  "url": "https://doi.org/10.1016/j.ijresmar.2026.11.006",
+  "first_seen": "2026-12-05T14:59:02Z"
+ },
+ {
+  "id": "W7242636447",
+  "title": "Too good to be true: The inverted U-shaped effects of product image aesthetics on sales performance",
+  "journal": "International Journal of Research in Marketing",
+  "date": "2026-12-01",
+  "abstract": "",
+  "url": "https://doi.org/10.1016/j.ijresmar.2026.11.003",
+  "first_seen": "2026-12-05T14:59:02Z"
  },
  {
   "id": "W7241581291",
@@ -123,15 +222,6 @@
   "date": "2026-11-20",
   "abstract": "This study examines how vertical and horizontal shelf position and shelf space affect product sales, and how these effects vary across brand types and shelf dimensions. Using sales data and detailed planogram changes from a leading convenience-store retailer, the analysis distinguishes primary NBs (market-leading national brands), secondary NBs (other nationally distributed brands), and PLs (private labels), and compares tall versus short and wide versus narrow shelves. On tall shelves, primary and secondary NBs perform best between the middle and top, whereas vertical position has little effect for PLs. On short shelves, NBs perform better toward the top and bottom, while PLs tend to perform better near the top. On wide shelves, primary NBs perform best slightly left of center, while horizontal position has little effect for secondary NBs and PLs. On narrow shelves, primary NBs perform best near the center, PLs left of center, and secondary NBs show only modest differences across positions. More shelf space increases sales most strongly for PLs. A shelf-optimization analysis suggests substantial model-implied sales improvements from shelf rearrangement. Overall, the findings help retailers assess and justify requests for contested premium positions and shelf space by showing which brand types benefit most across shelf types.",
   "url": "https://doi.org/10.1177/00222437261511889",
-  "first_seen": "2026-11-22T06:50:06Z"
- },
- {
-  "id": "W7237185175",
-  "title": "Implicit Algorithm Aversion: How Consumer Characteristics Shape Perceptions of Ads Designed by Undisclosed AI Versus Human Advertising Professionals",
-  "journal": "Journal of Advertising",
-  "date": "2026-11-20",
-  "abstract": "The emergence of generative artificial intelligence (AI) has profoundly reshaped the marketing landscape, providing scalable efficiencies in ad creation. However, the consumer side of AI integration remains underexplored. Drawing on algorithm aversion theory, this research extends the literature by examining how consumer characteristics moderate the persuasive impact of AI- and human-designed ads. Across a pretest and six large-scale experimental studies involving 6,579 consumer evaluations in Japan, this research finds that advertisements with undisclosed AI authorship often outperform human-designed advertisements in enhancing ad perceptions of creativity, credibility, clarity, and mental imagery (i.e., stimulating vivid consumer imagination) and, consequently, increasing purchase intentions. However, AI-generated ads are less effective among consumers with more generative AI experience, higher education, greater product category involvement, and lower interest in science. In these consumer segments, human-designed ads often have the advantage. These findings extend algorithm aversion theory by providing indirect evidence consistent with an implicit mechanism through which consumer characteristics trigger implicit algorithm detection (i.e., sensing algorithmic markers) and implicit algorithm aversion (i.e., subconscious devaluation of perceived artificiality) without requiring explicit disclosure of AI authorship. The findings inform marketing practice by emphasizing the importance of consumer segmentation.",
-  "url": "https://doi.org/10.1080/00913367.2026.2741824",
   "first_seen": "2026-11-22T06:50:06Z"
  },
  {
@@ -360,15 +450,6 @@
   "first_seen": "2026-11-08T06:39:49Z"
  },
  {
-  "id": "W7225171472",
-  "title": "Crowd Forensics and Warrant Braiding: Collaborative Persuasion Knowledge in AI Influencer Threads",
-  "journal": "Journal of Advertising",
-  "date": "2026-11-03",
-  "abstract": "Something odd happens under synthetic influencer posts as their comment section\\threads turn into detective investigations of glitches, lighting, and where the content came from and one viewer’s private suspicion becomes a public cue the next viewer inherits. This shift helps us extend the persuasion knowledge model with collaborative persuasion knowledge (CPK), a platform-level process through which networked consumers exchange forensic evidence and interpretive warrants to negotiate the legitimacy of a persuasion attempt. In 1,613 organic comments on 128 Instagram posts from 12 global synthetic influencer accounts, spanning 2018 to 2025 and coded at the comment level by two independent coders, we identify two mechanisms that follow different platform logics. Crowd forensics is collaborative auditing, whereby commenters inspect artifacts, trace provenance, and challenge the tactic. Warrant braiding works the other way, by assembling aesthetic, technological, and normative warrants that make synthetic engagement feel acceptable. The two mechanisms tend to appear under different conditions. Crowd forensics appears in 100 of 128 threads and is more common on posts with artificial intelligence disclosure, whereas warrant braiding appears in 32 threads, more common on carousels and lower-visibility posts. Overall, audiences recognize synthetic persuasion individually, and they also inspect, contest, and normalize it together, with implications for disclosure policy, creative format choices, and platform governance.",
-  "url": "https://doi.org/10.1080/00913367.2026.2711050",
-  "first_seen": "2026-11-05T06:54:37Z"
- },
- {
   "id": "W7225231563",
   "title": "Rethinking Customer Service Digitalization: Incongruent Frames and Alignment Mechanisms in Retailing",
   "journal": "Journal of Service Research",
@@ -402,15 +483,6 @@
   "date": "2026-11-02",
   "abstract": "Using data from the mineral water category on a price comparison platform that delivers real-time prompts of cheaper alternatives through “swap and save” buttons, this study examines whether and how these prompts influence persistent product choices in online grocery shopping.",
   "url": "https://doi.org/10.1287/mksc.2025.0541",
-  "first_seen": "2026-11-04T06:51:58Z"
- },
- {
-  "id": "W7225101814",
-  "title": "Cognitive Offloading to Generative AI: A Theoretical Framework for Memory, Metacognition, and Consumer Decision-Making",
-  "journal": "Journal of Advertising",
-  "date": "2026-11-02",
-  "abstract": "As generative artificial intelligence (Gen-AI) increasingly mediates product search, evaluation, and choice, consumer cognition is becoming distributed across human–AI systems. This shift challenges a largely unexamined assumption in advertising theory: that persuasion operates through cognitive elaboration within the individual consumer. Drawing on cognitive offloading research from cognitive psychology, we develop the CogOffload framework to explain when consumers delegate cognitive work to Gen-AI and what consequences follow. A seven-stage delegation continuum maps increasing levels of offloading, and a value-based cost-benefit framework identifies its antecedents and the moderators that shape how consumers weigh them. We propose three clusters of outcomes. First, offloading weakens memory for brands and product attributes while strengthening memory for AI-generated summaries. Second, it inflates metacognitive self-esteem and decision confidence, producing AI-induced overconfidence that reduces further information-seeking. Third, effects on decision quality depend on AI reliability: when AI is unreliable, verifying AI recommendations imposes cognitive and emotional costs but can restore impaired memory and recalibrate inflated confidence. Seven propositions and three long-term conjectures extend these effects to consumer autonomy, competence erosion, and brand loyalty. Together, the CogOffload framework positions advertising in the era of Gen-AI as operating within a distributed system of human and artificial cognition.",
-  "url": "https://doi.org/10.1080/00913367.2026.2725645",
   "first_seen": "2026-11-04T06:51:58Z"
  },
  {
@@ -493,6 +565,15 @@
   "abstract": "",
   "url": "https://doi.org/10.1016/j.ijresmar.2026.11.005",
   "first_seen": "2026-11-30T17:57:59Z"
+ },
+ {
+  "id": "W7242492795",
+  "title": "From “Flat” to fabulous: the premium signal of 3D logo design",
+  "journal": "Journal of Retailing",
+  "date": "2026-11-01",
+  "abstract": "",
+  "url": "https://doi.org/10.1016/j.jretai.2026.11.003",
+  "first_seen": "2026-12-05T14:59:02Z"
  },
  {
   "id": "W7224779731",
@@ -736,6 +817,33 @@
   "abstract": "Understanding consumers’ holistic journeys as unfolding events is paramount for managing service design and delivery. Touchpoints, “moments of truth” and critical incident research primarily focus on firm-facing events and consumers’ evaluations of firm encounters, rather than critical events in consumers’ own goal pursuit. This article introduces and uncovers the significance of milestone events in consumers’ journeys. Milestones are significant events that mark a major step or turning point in a consumer’s journey. Multi-stage, multi-context qualitative consumer journey research is used to inductively identify the key features and implications of milestones. They are distinct from other service events and consequential for consumers’ lives. This research fills a significant research gap in understanding consumer goal journeys. Identifying and understanding consumers’ milestone events enables service firms to support and improve goal progression; increase confidence in success; help consumers prepare for and interpret milestone outcomes; and manage risk by adjusting or pivoting from the goal.",
   "url": "https://doi.org/10.1007/s11747-026-01216-7",
   "first_seen": "2026-10-30T16:35:54Z"
+ },
+ {
+  "id": "W7237185175",
+  "title": "Implicit Algorithm Aversion: How Consumer Characteristics Shape Perceptions of Ads Designed by Undisclosed AI Versus Human Advertising Professionals",
+  "journal": "Journal of Advertising",
+  "date": "2026-10-20",
+  "abstract": "The emergence of generative artificial intelligence (AI) has profoundly reshaped the marketing landscape, providing scalable efficiencies in ad creation. However, the consumer side of AI integration remains underexplored. Drawing on algorithm aversion theory, this research extends the literature by examining how consumer characteristics moderate the persuasive impact of AI- and human-designed ads. Across a pretest and six large-scale experimental studies involving 6,579 consumer evaluations in Japan, this research finds that advertisements with undisclosed AI authorship often outperform human-designed advertisements in enhancing ad perceptions of creativity, credibility, clarity, and mental imagery (i.e., stimulating vivid consumer imagination) and, consequently, increasing purchase intentions. However, AI-generated ads are less effective among consumers with more generative AI experience, higher education, greater product category involvement, and lower interest in science. In these consumer segments, human-designed ads often have the advantage. These findings extend algorithm aversion theory by providing indirect evidence consistent with an implicit mechanism through which consumer characteristics trigger implicit algorithm detection (i.e., sensing algorithmic markers) and implicit algorithm aversion (i.e., subconscious devaluation of perceived artificiality) without requiring explicit disclosure of AI authorship. The findings inform marketing practice by emphasizing the importance of consumer segmentation.",
+  "url": "https://doi.org/10.1080/00913367.2026.2741824",
+  "first_seen": "2026-11-22T06:50:06Z"
+ },
+ {
+  "id": "W7225171472",
+  "title": "Crowd Forensics and Warrant Braiding: Collaborative Persuasion Knowledge in AI Influencer Threads",
+  "journal": "Journal of Advertising",
+  "date": "2026-10-20",
+  "abstract": "Something odd happens under synthetic influencer posts as their comment section\\threads turn into detective investigations of glitches, lighting, and where the content came from and one viewer’s private suspicion becomes a public cue the next viewer inherits. This shift helps us extend the persuasion knowledge model with collaborative persuasion knowledge (CPK), a platform-level process through which networked consumers exchange forensic evidence and interpretive warrants to negotiate the legitimacy of a persuasion attempt. In 1,613 organic comments on 128 Instagram posts from 12 global synthetic influencer accounts, spanning 2018 to 2025 and coded at the comment level by two independent coders, we identify two mechanisms that follow different platform logics. Crowd forensics is collaborative auditing, whereby commenters inspect artifacts, trace provenance, and challenge the tactic. Warrant braiding works the other way, by assembling aesthetic, technological, and normative warrants that make synthetic engagement feel acceptable. The two mechanisms tend to appear under different conditions. Crowd forensics appears in 100 of 128 threads and is more common on posts with artificial intelligence disclosure, whereas warrant braiding appears in 32 threads, more common on carousels and lower-visibility posts. Overall, audiences recognize synthetic persuasion individually, and they also inspect, contest, and normalize it together, with implications for disclosure policy, creative format choices, and platform governance.",
+  "url": "https://doi.org/10.1080/00913367.2026.2711050",
+  "first_seen": "2026-11-05T06:54:37Z"
+ },
+ {
+  "id": "W7225101814",
+  "title": "Cognitive Offloading to Generative AI: A Theoretical Framework for Memory, Metacognition, and Consumer Decision-Making",
+  "journal": "Journal of Advertising",
+  "date": "2026-10-20",
+  "abstract": "As generative artificial intelligence (Gen-AI) increasingly mediates product search, evaluation, and choice, consumer cognition is becoming distributed across human–AI systems. This shift challenges a largely unexamined assumption in advertising theory: that persuasion operates through cognitive elaboration within the individual consumer. Drawing on cognitive offloading research from cognitive psychology, we develop the CogOffload framework to explain when consumers delegate cognitive work to Gen-AI and what consequences follow. A seven-stage delegation continuum maps increasing levels of offloading, and a value-based cost-benefit framework identifies its antecedents and the moderators that shape how consumers weigh them. We propose three clusters of outcomes. First, offloading weakens memory for brands and product attributes while strengthening memory for AI-generated summaries. Second, it inflates metacognitive self-esteem and decision confidence, producing AI-induced overconfidence that reduces further information-seeking. Third, effects on decision quality depend on AI reliability: when AI is unreliable, verifying AI recommendations imposes cognitive and emotional costs but can restore impaired memory and recalibrate inflated confidence. Seven propositions and three long-term conjectures extend these effects to consumer autonomy, competence erosion, and brand loyalty. Together, the CogOffload framework positions advertising in the era of Gen-AI as operating within a distributed system of human and artificial cognition.",
+  "url": "https://doi.org/10.1080/00913367.2026.2725645",
+  "first_seen": "2026-11-04T06:51:58Z"
  },
  {
   "id": "W7222997881",
@@ -1432,10 +1540,10 @@
  },
  {
   "id": "W7213274554",
-  "title": "EXPRESS: When Consumers Prefer Point Versus Range Estimates of Product Performance",
+  "title": "When Consumers Prefer Point Versus Range Estimates of Product Performance",
   "journal": "Journal of Marketing Research",
   "date": "2026-09-16",
-  "abstract": "Product performance claims play an important role in shaping consumers’ purchase decisions. Through six preregistered studies, including one field study, the authors demonstrate that consumers’ preferences for point versus range performance estimates in common comparative purchase settings depend on whether their attention is directed toward the content of the claim or the manner of its presentation. At baseline, consumers focus on what information is communicated and prefer point over range estimates because point estimates convey greater certainty about the expected performance outcome. When consumers’ persuasion knowledge is activated, however, their attention shifts toward how information is communicated. In this mode, the format of the claim, rather than the stated performance figures, becomes relatively more informative: range estimates signal brand transparency by acknowledging the natural variability of real-world performance, enhancing perceived trustworthiness and reversing consumer preference. These effects are attenuated when products are evaluated in isolation rather than compared side by side. Collectively, these findings inform both theory and practice by revealing when and why consumers prefer point versus range estimates of product performance.",
+  "abstract": "Product performance claims play an important role in shaping consumers’ purchase decisions. Through six preregistered studies, including one field study, the authors demonstrate that consumers’ preferences for point versus range performance estimates in common comparative purchase settings depend on whether their attention is directed toward the content of the claim or the manner of its presentation. At baseline, consumers focus on what information is communicated and prefer point over range estimates because point estimates convey greater certainty about the expected performance outcome. When consumers’ persuasion knowledge is activated, however, their attention shifts toward how information is communicated. In this mode, the format of the claim, rather than the stated performance figures, becomes relatively more informative: Range estimates signal brand transparency by acknowledging the natural variability of real-world performance, enhancing perceived trustworthiness and reversing consumer preference. These effects are attenuated when products are evaluated in isolation rather than compared side by side. Collectively, these findings inform both theory and practice by revealing when and why consumers prefer point versus range estimates of product performance.",
   "url": "https://doi.org/10.1177/00222437261490921",
   "first_seen": "2026-10-30T16:35:54Z"
  },
