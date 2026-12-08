@@ -1,5 +1,14 @@
 [
  {
+  "id": "W7247694308",
+  "title": "Stewards of Sacrifice: Transforming the Meanings of Bad Death",
+  "journal": "Journal of Consumer Research",
+  "date": "2026-12-07",
+  "abstract": "Death at the end of a full life differs profoundly from a life cut short. This is reflected in how loved ones deal with unexpected tragedies. Consumer researchers examine commemorative rituals, consumption associated with loss and how families make sense of death. Yet this scholarship has focused on expected death, leaving underexplored how the circumstances of death shape the meanings families assign to it. Unexpected death bears the hallmark of a \"bad death\": tragic, uncontrolled, and laden with lost possibilities. Through an ethnographic study of bereaved family members of deceased organ donation in the UK, this research theorizes how families navigate transformation from bad death toward good death. We identify stewardship and sacrifice as interrelated processes through which families assume responsibility for the deceased’s bodily remains and transform the meanings of untimely loss. Deceased organ donation does not eliminate grief but alters the meanings of death. In doing so, it enables families to extend the deceased's lifespan, expand the impact of their truncated life, and attribute continuity to the deceased through the restored lives of recipients. These findings extend consumer research on death, stewardship, and sacrifice, and identify implications for healthcare practice and donor family support.",
+  "url": "https://doi.org/10.1093/jcr/ucag044",
+  "first_seen": "2026-12-08T17:30:24Z"
+ },
+ {
   "id": "W7242613228",
   "title": "Time will tell: An argument and roadmap for longitudinal consumer research",
   "journal": "Journal of Consumer Psychology",
@@ -94,7 +103,7 @@
   "title": "Gender dynamics theory: setting an agenda for relevant marketing research",
   "journal": "International Journal of Research in Marketing",
   "date": "2026-12-01",
-  "abstract": "",
+  "abstract": "In this paper, we introduce a novel theory to guide marketing scholars in research that has a gender focus. Gender dynamics theory (GDT) is an ordering theory that challenges existing narratives and moves marketing away from outdated views of gender, such as mischaracterising gender as a binary, overlooking the complexities of gender identity and fluidity, and ignoring crucial sociocultural differences and injustices. By creating a new theory, we empower researchers in the future to engage in gender scholarship that recognises gender dynamics as fluid, evolving, culturally bound, and time- and context-dependent. In doing so, we provide a nuanced lens to understand consumers, consumption, and markets, to encourage research that is inclusive, expansive, rigorous, and relevant. As an ordering theory, GDT provides conceptual order and a much-needed scientific shorthand to study gender and offers a set of guiding principles that ground gender in more contemporary and inclusive ways. It recognises how gender is affected by both power imbalances and power structures and practices. GDT presents four broad research types, based on the unit of analysis (individuals vs. systems) and epistemological position (constructivist vs. critical): 1) Gendered Consumer Identities; 2) Gender, Markets, and Systems; 3) Lived Experience of Gender Injustices; and, 4) Systemic Gender Injustices. We offer a future research agenda, providing examples of potential research questions for each type and illustrating how each type can be applied. GDT provides a theoretical roadmap that can lead to improved theoretical advancements and enhanced practical relevance for marketing scholars studying gender.",
   "url": "https://doi.org/10.1016/j.ijresmar.2026.11.004",
   "first_seen": "2026-12-03T05:59:48Z"
  },
@@ -1350,6 +1359,15 @@
   "first_seen": "2026-10-30T16:35:54Z"
  },
  {
+  "id": "W7203857156",
+  "title": "Agentic AI and the New Architecture of Marketing Relationships",
+  "journal": "Journal of Marketing",
+  "date": "2026-09-30",
+  "abstract": "AI agents now search, negotiate, and transact for firms and customers, reshaping how marketing relationships form and evolve. This article introduces business-to-agent-to-customer (B2A2C) marketing, a triadic exchange structure in which firms and their AI agents interact directly with customers and their AI agents. B2A2C exchange rests on delegation, multiplicity, and infrastructural mediation, and it creates coordination and governance problems that existing marketing theories do not fully address. To explain relationship management in B2A2C markets, the authors propose customer–agent relationship marketing (CARMA), an organic marketing theory built around five interdependent mechanisms: calibration, accountability, reciprocity, mediation, and adaptivity. CARMA departs from relationship marketing and principal–agent theory by treating exchange not as direct firm–customer interaction or single-agent alignment, but as a system in which both sides delegate to learning agents governed together. The authors develop eight propositions on the antecedents of delegation, the relational failures arising without CARMA's mechanisms, and how these mechanisms vary by context and agent capability. They argue that trust becomes an ex ante condition, that infrastructure and machine-readable reciprocity shape loyalty through protocol design, and that alignment across human, infrastructural, and agentic layers becomes a source of competitive advantage. Finally, the article provides six key performance indicators for CARMA and a CARMA Readiness Assessor for evaluating B2A2C readiness.",
+  "url": "https://doi.org/10.1177/00222429261481116",
+  "first_seen": "2026-10-30T16:35:54Z"
+ },
+ {
   "id": "W7214807616",
   "title": "Growing sentimental value through object usage",
   "journal": "Journal of Consumer Psychology",
@@ -2041,15 +2059,6 @@
   "abstract": "Online content platforms monetize user engagement through advertising and share ad revenue with content creators to incentivize content provision. A central design decision for these platforms is the choice of ad intensity policy, which governs how advertising load is determined and shapes creator incentives, content quality, consumer consumption behaviors, and platform profitability. The authors analyze a model with one platform and two competing content creators to study three ad intensity policies: differentiated advertising (DA), uniform advertising (UA), and creator-set advertising. With symmetric creators and quality-independent marginal ad revenue, UA intensifies quality-based competition among creators and leads to higher revenue-sharing rate, content quality, advertising intensity, and platform profit than DA. Creators benefit more from UA than from DA when creator substitutability is low, but may prefer DA when substitutability is high. Compared with DA, creator-set advertising weakens incentives for content investment, resulting in lower content quality, lower ad intensity, and reduced platform profit; its effects on creators and consumers depend on the degree of creator substitutability. Extensions show that relaxing the benchmark assumptions—such as allowing for creator asymmetry or quality-dependent marginal ad revenue—can overturn UA's advantage and make DA more profitable, highlighting that no single ad intensity policy is universally optimal.",
   "url": "https://doi.org/10.1177/00222437261452611",
   "first_seen": "2026-11-21T06:51:38Z"
- },
- {
-  "id": "W7203857156",
-  "title": "Agentic AI and the New Architecture of Marketing Relationships",
-  "journal": "Journal of Marketing",
-  "date": "2026-08-21",
-  "abstract": "AI agents now search, negotiate, and transact for firms and customers, reshaping how marketing relationships form and evolve. This article introduces business-to-agent-to-customer (B2A2C) marketing, a triadic exchange structure in which firms and their AI agents interact directly with customers and their AI agents. B2A2C exchange rests on delegation, multiplicity, and infrastructural mediation, and it creates coordination and governance problems that existing marketing theories do not fully address. To explain relationship management in B2A2C markets, the authors propose customer–agent relationship marketing (CARMA), an organic marketing theory built around five interdependent mechanisms: calibration, accountability, reciprocity, mediation, and adaptivity. CARMA departs from relationship marketing and principal–agent theory by treating exchange not as direct firm–customer interaction or single-agent alignment, but as a system in which both sides delegate to learning agents governed together. The authors develop eight propositions on the antecedents of delegation, the relational failures arising without CARMA's mechanisms, and how these mechanisms vary by context and agent capability. They argue that trust becomes an ex ante condition, that infrastructure and machine-readable reciprocity shape loyalty through protocol design, and that alignment across human, infrastructural, and agentic layers becomes a source of competitive advantage. Finally, the article provides six key performance indicators for CARMA and a CARMA Readiness Assessor for evaluating B2A2C readiness.",
-  "url": "https://doi.org/10.1177/00222429261481116",
-  "first_seen": "2026-10-30T16:35:54Z"
  },
  {
   "id": "W7203901346",
