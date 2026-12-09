@@ -9,6 +9,33 @@
   "first_seen": "2026-12-08T17:30:24Z"
  },
  {
+  "id": "W7248772308",
+  "title": "EXPRESS: Navigating Endogeneity in Marketing Research",
+  "journal": "Journal of Marketing",
+  "date": "2026-12-07",
+  "abstract": "Marketing researchers often study actionable predictors and stakeholder-relevant outcomes using observational data, yet such data may yield biased estimates due to endogeneity. While methodological rigor is important, the increasing demand for perfectly causal estimates may constrain the real-world relevance of marketing research. We shed light on this dilemma through a survey of 160 associate editors, editorial review board members, and recent authors from the four leading marketing journals, highlighting the diversity of perceptions held among researchers. A review of 108 recent observational studies from the same journals reveals considerable variation in how endogeneity is addressed and highlights gaps in current methodological practice. To address the need for a structured decision framework to assess and deal with endogeneity concerns, we develop a balanced approach for observational marketing research that delineates (1) distinct sources of endogeneity, (2) prevention-first strategies to mitigate bias, (3) sensitivity analysis to assess residual endogeneity risk, and (4) correction methods reserved for cases in which their assumptions are defensible. This framework offers actionable guidance for authors designing observational studies, reviewers evaluating endogeneity claims, and editors balancing methodological rigor with substantive relevance.",
+  "url": "https://doi.org/10.1177/00222429261517216",
+  "first_seen": "2026-12-09T19:48:04Z"
+ },
+ {
+  "id": "W7248777499",
+  "title": "EXPRESS: Versioning Digital Subscriptions under Endogenous Account Sharing",
+  "journal": "Journal of Marketing Research",
+  "date": "2026-12-07",
+  "abstract": "Digital content providers often offer high-quality plans designed for household sharing, yet these plans can also facilitate the excessive account sharing providers seek to control. We study this versioning problem in a model where consumers differ in their willingness to share and endogenously choose their sharing group size in equilibrium. The provider sets prices while accounting for both the market’s underlying sharing potential and countervailing pressures against sharing. Our analysis shows that endogenous group formation fundamentally changes the provider’s versioning incentives: even when a standard digital-goods benchmark predicts no versioning, consumers’ ability to share can itself make versioning optimal. We further show that pricing has subtle effects because a lower group-plan price can reduce equilibrium group size enough to raise the effective per-user price faced by sharing consumers. Thus, the provider must use pricing not only to extract surplus, but also to manage the group sizes that emerge endogenously. We characterize when the provider versions, when it instead offers only one plan, and how optimal pricing varies with the extent of sharing risk.",
+  "url": "https://doi.org/10.1177/00222437261516745",
+  "first_seen": "2026-12-09T19:48:04Z"
+ },
+ {
+  "id": "W7248857534",
+  "title": "The Impact of Waiting Time Guarantees on Customer Satisfaction in Unobservable Waits",
+  "journal": "Journal of Service Research",
+  "date": "2026-12-07",
+  "abstract": "This research examines how waiting time guarantees affect satisfaction during unobservable waits where customers receive no feedback about duration and cannot track their progress. Although time guarantees typically reduce uncertainty, our studies reveal several paradoxical effects of such guarantees in these service contexts. We show that a time guarantee raises satisfaction early during an unobservable wait. However, as the promised time nears without any sign of progress, this initial effect fades, leading to a sharp decline in satisfaction even if the guarantee is ultimately met. Surprisingly, loose, range-based guarantees help prevent this satisfaction drop observed for strict, point-based guarantees by allowing more flexible interpretation of the initial promise. We also find that an update confirming the provider’s intent to meet the guarantee can interrupt the late-stage downward trend in satisfaction, especially when delivered late rather than early during the wait. We use these findings to provide practical guidance for designing guarantees and communication strategies in unobservable settings.",
+  "url": "https://doi.org/10.1177/10946705261490021",
+  "first_seen": "2026-12-09T19:48:04Z"
+ },
+ {
   "id": "W7242613228",
   "title": "Time will tell: An argument and roadmap for longitudinal consumer research",
   "journal": "Journal of Consumer Psychology",
@@ -1711,10 +1738,10 @@
  },
  {
   "id": "W7210281977",
-  "title": "EXPRESS: Every Minute Counts: The Added-Unit Effect In Time Perception",
+  "title": "Every Minute Counts: The Added-Unit Effect in Time Perception",
   "journal": "Journal of Marketing Research",
   "date": "2026-09-06",
-  "abstract": "People encounter and evaluate temporal information every day, for example when evaluating product delivery terms or choosing between online courses. Using data from an online course aggregator platform and nine pre-registered experiments, we show that describing time with a larger and a smaller unit (e.g., “by 8 PM on June 30”, “2 hours and 59 minutes”) rather than with a larger unit alone (e.g., “by the end of day on June 30”, “3 hours”) increases perceived duration. We refer to this phenomenon as the added-unit effect. The added-unit effect emerges because added smaller units change people’s mental representation of time, making them more likely to construe time as a collection of more numerous, smaller units. We document the effect across multiple unit combinations (e.g., dates + hours, hours + minutes, minutes + seconds) and show its implications for online course interest, evaluations of product efficacy, temporal goal setting, and time–money trade-offs. This research contributes to a more nuanced understanding of how number and unit information shape people’s judgments and adds to extant work on time perception.",
+  "abstract": "People encounter and evaluate temporal information every day, for example when evaluating product delivery terms or choosing between online courses. Using data from an online course aggregator platform and nine preregistered experiments, the authors show that describing time with a larger and a smaller unit (e.g., “by 8 PM on June 30,” “2 hours and 59 minutes”) rather than with a larger unit alone (e.g., “by the end of day on June 30,” “3 hours”) increases perceived duration. This phenomenon, termed the added-unit effect, emerges because added smaller units change people's mental representation of time, making them more likely to construe time as a collection of more numerous, smaller units. The authors document the effect across multiple unit combinations (e.g., dates + hours, hours + minutes, minutes + seconds) and show its implications for online course interest, evaluations of product efficacy, temporal goal setting, and time–money trade-offs. This research contributes to a more nuanced understanding of how number and unit information shape people's judgments and adds to extant work on time perception.",
   "url": "https://doi.org/10.1177/00222437261488297",
   "first_seen": "2026-10-30T16:35:54Z"
  },
