@@ -1,5 +1,23 @@
 [
  {
+  "id": "W7222941071",
+  "title": "Practice Paper: AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads",
+  "journal": "Marketing Science",
+  "date": "2026-12-14",
+  "abstract": "As Taboola prepared to launch its GenAI Ad Maker, a tool that lets advertisers create ad images within the platform, it faced a consequential question about whether artificial intelligence (AI)-generated ad images would perform well with real consumers and under what conditions. Working with Taboola, we construct a quasi-experimental comparison of 4,633 “sibling ads,” meaning ads with AI-generated or human-made images launched by the same advertisers, in identical campaign settings, at the same time. These ads span more than 369 million impressions and 2.5 million clicks. We do not find a detectable average click-through-rate disadvantage for AI-generated images relative to human-made images. However, this average masks an important boundary condition: Ads with AI-generated images outperform human-made ads when the AI images do not “look like AI.” We identify key visual features influencing consumers’ perceptions of whether an ad looks AI generated. Although AI generates sharper, clearer, and less blurry images with larger faces, consumers associate these features with human-made ads. On the other hand, in line with consumers’ expectations, aesthetics, lower warmth, and intense color saturation in ads signal AI generation. These findings support Taboola’s roll-out communication, advertiser guidance, and continued refinement of the GenAI Ad Maker. History: Puneet Manchanda served as the senior editor for this article. Supplemental Material: The online appendices and data files are available at https://doi.org/10.1287/mksc.2025.0547 .",
+  "url": "https://doi.org/10.1287/mksc.2025.0547",
+  "first_seen": "2026-10-30T16:35:54Z"
+ },
+ {
+  "id": "W7252269524",
+  "title": "EXPRESS: The Effects of Lexical Category in Marketing Communication: Verbs Versus Nouns",
+  "journal": "Journal of Interactive Marketing",
+  "date": "2026-12-14",
+  "abstract": "Verbs and nouns are two lexical categories that are mandatory to form a sentence. While research has shown that certain verbs and nouns affect consumers, it is not clear which of those two lexical categories is more influential in marketing communications. The current research addresses that question, suggesting that, while the lexical category of nouns denotes stillness and stability, verbs denote movement and action, and are therefore more likely to drive consumers to act. We further suggest that this effect is mediated by the mobilizing power of dynamism, which is more characteristic of verbs than nouns. Eight studies, including text analysis of a large dataset, field experiments, and follow-up online experiments, support these predictions. These findings provide actionable recommendations, informing marketers not only about the superiority of verbs over nouns in interactions with and between consumers, but also about why these processes occur and under what circumstances the superiority of verbs over nouns may be weakened.",
+  "url": "https://doi.org/10.1177/10949968261518518",
+  "first_seen": "2026-12-16T01:47:27Z"
+ },
+ {
   "id": "W7251247760",
   "title": "Fostering Brand Authenticity Through the Frontline",
   "journal": "Journal of Service Research",
@@ -1014,15 +1032,6 @@
   "date": "2026-10-20",
   "abstract": "This paper investigates service interaction vulnerability (SIV) within emergency departments, where both patients and providers are susceptible to heightened vulnerability. Providers face exhaustion from long shifts, high patient volumes, challenging patient behaviors, and systemic constraints contributing to emotional exhaustion. Patients, meanwhile, feel vulnerable due to illness or injury and their dependency on providers, compounded by the ways in which presenting certain characteristics, such as intimate partner violence, substance use, or suicidal ideation, can shape how they are perceived and treated in the system. These dynamics often result in unintended negative consequences that exacerbate perceived vulnerability for both patients and providers. Employing a mixed-method approach, including hospital data analysis and netnography, this study introduces a theoretical framework for SIV that illuminates how patient–provider interactions can exacerbate or mitigate vulnerabilities. By examining how these interactions shape the likelihood of service failure or successful service encounters, the study advances understanding of dual vulnerability in high-stakes service contexts.",
   "url": "https://doi.org/10.1177/10946705261474258",
-  "first_seen": "2026-10-30T16:35:54Z"
- },
- {
-  "id": "W7222941071",
-  "title": "AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads",
-  "journal": "Marketing Science",
-  "date": "2026-10-19",
-  "abstract": "As Taboola prepared to launch its GenAI Ad Maker, a tool that lets advertisers create ad images within the platform, it faced a consequential question about whether AI-generated ad images would perform well with real consumers, and under what conditions. Working with Taboola, we construct a quasi-experimental comparison of 4,633 ‘sibling ads,’ meaning AI-generated and human-made images launched by the same advertisers, in identical campaign settings, at the same time. These ads span more than 369 million impressions and 2.5 million clicks. We do not find a detectable average click-through-rate disadvantage for AI-generated images relative to their human-made siblings. However, this average masks an important boundary condition: ads with AI-generated images outperform human-made ads when the AI images do not ‘look like AI.’ We identify key visual features influencing consumers’ perceptions of whether an ad looks AI-generated. While AI generates sharper, clearer, and less blurry images with larger faces, consumers associate these features with human-made ads. On the other hand, in line with consumers’ expectations, aesthetics, lower warmth, and intense color saturation in ads signal AI generation. These findings support Taboola’s roll-out communication, advertiser guidance, and continued refinement of the GenAI Ad Maker.",
-  "url": "https://doi.org/10.1287/mksc.2025.0547",
   "first_seen": "2026-10-30T16:35:54Z"
  },
  {
