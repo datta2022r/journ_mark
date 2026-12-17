@@ -1,5 +1,23 @@
 [
  {
+  "id": "W7252582179",
+  "title": "Beyond AI adoption: Extending return on AI through applications, implementation, and organizational structure",
+  "journal": "Journal of the Academy of Marketing Science",
+  "date": "2026-12-16",
+  "abstract": "This paper extends Kanuri et al.’s (2026) Return on AI (RoAI) framework by examining how application characteristics and organizational implementation shape the economic consequences of AI investments in marketing. It distinguishes the underlying technology from the specific application and the organizational implementation through which application capabilities are converted into action. The application provides the appropriate unit of analysis, while implementation helps explain differences in realized economic value. RoAI complements conventional financial evaluation based on incremental cash flows and their present value by diagnosing mechanisms that affect benefits, costs, and value capture over time. The paper develops three propositions. First, preserving opportunities for employees to exercise substantive judgment can mitigate the erosion of human marketing capabilities associated with delegated judgment. Second, aligning decision authority with implementation responsibility strengthens the relationship between application performance and incremental cash flow. Third, structural dispersion can weaken this relationship by increasing coordination demands, although integration mechanisms may mitigate the effect. These propositions clarify organizational conditions that influence the economic returns from AI applications.",
+  "url": "https://doi.org/10.1007/s11747-026-01227-4",
+  "first_seen": "2026-12-17T12:11:14Z"
+ },
+ {
+  "id": "W7252614149",
+  "title": "Agentic AI in Advertising: A Framework for Consumer Search, Delegation, and Trust",
+  "journal": "Journal of Advertising",
+  "date": "2026-12-16",
+  "abstract": "This paper develops the advertising and intelligent delegated enhanced search (AIDES) framework to explain how delegated artificial intelligence (AI) agents are reshaping consumer search and advertising. Integrating the uses and gratifications theory, social exchange theory, and social penetration theory, we conceptualize delegated agents as ongoing decision proxies that pursue consumer search goals, filter persuasive content, and operate through varying degrees of autonomy and search logics: push, pull, and iterative push-pull. We identify delegation archetypes as flexible configurations within a broader delegation space (e.g., Predictor, Normative, Relational), and show how trust, perceived efficacy, bias, and self–brand connection shape delegation decisions and the distribution of agency between consumers and AI. Across five stages—(1) consumer needs and delegation logic; (2) gatekeeping and agent delegation; (3) relational norms;(4) communication of search results; and (5) the search outcome ecosystem—we theorize how exchange and communal norms, together with communication style, influence the search outcome ecosystem, including consumers, brands, and delegated agents. We introduce agentic delegated trust as the dynamic, situational willingness to accept vulnerability when delegating partial or full discretionary authority to an AI agent, and we outline implications for advertising strategies that must now target both human consumers and algorithmic gatekeepers.",
+  "url": "https://doi.org/10.1080/00913367.2026.2760248",
+  "first_seen": "2026-12-17T12:11:14Z"
+ },
+ {
   "id": "W7222941071",
   "title": "Practice Paper: AI in Disguise—Quasi-Experimental Analysis of a Large-Scale Deployment of AI-Generated Ads",
   "journal": "Marketing Science",
@@ -277,6 +295,15 @@
   "abstract": "",
   "url": "https://doi.org/10.1016/s0022-4359(26)00109-0",
   "first_seen": "2026-12-13T20:42:59Z"
+ },
+ {
+  "id": "W7202018661",
+  "title": "Recycling rivalry: social identity appeals increase recycling when combined with intergroup comparison",
+  "journal": "International Journal of Research in Marketing",
+  "date": "2026-12-01",
+  "abstract": "While many people recycle at home, they are less likely to do so in public, where waste volumes are high and personal responsibility for proper disposal is low. We examine whether social identity appeals can increase recycling in these settings. Across two preregistered season-long field experiments conducted at a Norwegian Premier Division football stadium, we test the independent and combined effects of ingroup and outgroup appeals and an intergroup comparison intervention on recycling behavior. In Study 1 ( N = 5714), a standalone ingroup appeal did not increase recycling relative to outgroup appeals. However, when the ingroup appeal was combined with an intergroup comparison intervention, implemented as a league table ranking visiting clubs by recycling performance, recycling rates increased from 15.3% to 52.9%, exceeding any other condition. Study 2 ( N = 6598) replicated this effect against a no-intervention control, with recycling rates of 34.7% in the control condition versus 56.7% in the intervention condition. Study 3, a preregistered post-game survey among Study 2's participants, found that the combined intervention was associated with greater perceived importance of contributing to the ingroup's success. These findings demonstrate that social identity appeals can increase recycling when combined with intergroup comparison.",
+  "url": "https://doi.org/10.1016/j.ijresmar.2026.12.001",
+  "first_seen": "2026-12-17T12:11:14Z"
  },
  {
   "id": "W7241581291",
@@ -946,10 +973,10 @@
  },
  {
   "id": "W7223280551",
-  "title": "EXPRESS: Interactive Blind Lead-In Ads and Purchase Conversion: The Roles of Completion and Creative Design Features",
+  "title": "Interactive Blind Lead-In Ads and Purchase Conversion: The Roles of Completion and Creative Design Features",
   "journal": "Journal of Interactive Marketing",
   "date": "2026-10-22",
-  "abstract": "Interactive display advertising increasingly employs delayed product disclosure in multi-stage formats, yet little is known about how they affect purchase behavior when exposure to the reveal depends on users’ interaction. This article studies interactive blind lead-in (BLI) ads with a randomized field experiment: over 109,000 customers of a book retailer were assigned to a BLI ad with delayed reveal or a static ad with immediate disclosure. The experiment identifies a boundary condition on the transfer of prior interactivity findings to user-controlled delayed-reveal advertising: assignment to the BLI format does not increase average purchase conversion, as interactivity’s positive mechanisms need not produce a conversion gain when most exposures end before the reveal. Using random assignment as an instrument, completing the BLI sequence increases long-term purchase conversion among compliers (a 46.6% lift; 437 completions per incremental purchase), indicating that delayed-reveal interactivity is effective only when users meaningfully interact with the ad. Completion varies across ads consistent with a Cost-of-Progress framework: early informational cues predict higher completion, late-stage textual and visual complexity predicts lower completion, and social cues predict higher completion when placed before the final stage. A supplementary study shows that the downstream impact of BLI interaction depends on overall hedonic experience.",
+  "abstract": "Interactive display advertising increasingly employs delayed product disclosure in multistage formats, yet little is known about how they affect purchase behavior when exposure to the reveal depends on users’ interaction. This article studies interactive blind lead-in (BLI) ads with a randomized field experiment: Over 109,000 customers of a book retailer were assigned to a BLI ad with delayed reveal or a static ad with immediate disclosure. The experiment identifies a boundary condition on the transfer of prior interactivity findings to user-controlled delayed-reveal advertising: Assignment to the BLI format does not increase average purchase conversion, as interactivity's positive mechanisms need not produce a conversion gain when most exposures end before the reveal. Using random assignment as an instrument, the authors find that completing the BLI sequence increases long-term purchase conversion among compliers (a 46.6% lift; 437 completions per incremental purchase), indicating that delayed-reveal interactivity is effective only when users meaningfully interact with the ad. Completion varies across ads, consistent with a cost-of-progress framework: Early informational cues predict higher completion, late-stage textual and visual complexity predicts lower completion, and social cues predict higher completion when placed before the final stage. A supplementary study shows that the downstream impact of BLI interaction depends on overall hedonic experience.",
   "url": "https://doi.org/10.1177/10949968261503210",
   "first_seen": "2026-10-30T16:35:54Z"
  },
