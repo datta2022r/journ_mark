@@ -1,5 +1,23 @@
 [
  {
+  "id": "W4399431541",
+  "title": "Retailer Price Competition and Assortment Differentiation: Evidence from Entry Lotteries",
+  "journal": "Marketing Science",
+  "date": "2026-12-17",
+  "abstract": "This paper studies how local competition affects pricing and product assortment decisions. We leverage a unique circumstance in the context of the legalized cannabis industry in Washington State, where retail licenses were allocated via a lottery, which generates quasi-random variation in the number and proximity of competitors. This natural experiment helps address the endogeneity issues commonly encountered in causal analyses of competitive effects. The analyses yield three key findings: first, additional nearby competitors reduce markups, with nearly all of the effect concentrated in the first two competitors. Second, retailers facing more nearby competition differentiate their assortments. Third, this differentiation helps mitigate the intensity of price competition among retailers. In a partial equilibrium simulation, we evaluate a 10% increase in the number of licensed retailers and estimate that it would reduce markups and generate approximately $7.6 million in annual consumer savings. These findings shed light on the nature of localized competition and the implications of entry restrictions in regulated retail markets.",
+  "url": "https://doi.org/10.1287/mksc.2024.0902",
+  "first_seen": "2026-12-18T11:50:31Z"
+ },
+ {
+  "id": "W4405065919",
+  "title": "EXPRESS: Policy-Aware Sampling: Prioritizing Consequential Customers for Optimized Targeting Policies",
+  "journal": "Journal of Marketing Research",
+  "date": "2026-12-17",
+  "abstract": "Firms often rely on randomized experiments to estimate customer-level treatment effects for targeting policies. Standard “test-then-learn” approaches sample customers uniformly to optimize estimation accuracy while ignoring economic objectives, leading to statistically sound yet suboptimal targeting policies. We propose a policy-aware sampling strategy— that directly incorporates the firm’s profit-maximizing objective into experimental design. Specifically, we introduce expected profit loss (EPL), a criterion that quantifies each customer’s learning value by measuring the financial impact of treatment effect estimation errors on targeting profitability. We show that EPL-based sampling achieves near-optimality with theoretical guarantees, and develop a sequential algorithm that prioritizes customers with the highest EPLs for practical implementation. Using simulations and two empirical applications, we show that our approach performs competitively across a range of settings, with the largest gains arising when economically consequential customers are scarce or difficult to predict. Across the empirical applications, EPL sampling improves targeting performance by 5% to 10% in profit terms relative to standard approaches, and achieves comparable outcomes with 30% to 80% fewer experimental samples, highlighting substantial gains in both targeting effectiveness and data efficiency. Our results highlight the value of aligning experimental design with the firm’s downstream targeting objectives.",
+  "url": "https://doi.org/10.1177/00222437261520163",
+  "first_seen": "2026-12-18T11:50:31Z"
+ },
+ {
   "id": "W7252582179",
   "title": "Beyond AI adoption: Extending return on AI through applications, implementation, and organizational structure",
   "journal": "Journal of the Academy of Marketing Science",
@@ -1135,10 +1153,10 @@
  },
  {
   "id": "W7222550305",
-  "title": "EXPRESS: The Role of Digital Ad Clutter in Ad Viewership and Memory",
+  "title": "The Role of Digital Ad Clutter in Ad Viewership and Memory",
   "journal": "Journal of Marketing Research",
   "date": "2026-10-15",
-  "abstract": "Advertisers face an increasingly cluttered digital ecosystem where customer attention matters. Despite this, the extent to which digital advertising clutter influences ad viewership remains unclear. This paper presents three separate eye-tracking experiments (subjects: N = 99, N = 250, and N = 575) using over a dozen custom-built web pages to better understand how digital ad clutter affects consumers’ viewing of digital ads. Across experiments, we show that increased clutter led consumers to allocate more attention to the overall advertising space and adjust how they distribute viewership across ad positions. A complementary survey revealed that clutter also reduced ad memory and recall for individual ads. We discuss the implications for advertisers and publishers regarding ad pricing and placement in crowded digital environments.",
+  "abstract": "Advertisers face an increasingly cluttered digital ecosystem where customer attention matters. Despite this, the extent to which digital advertising clutter influences ad viewership remains unclear. This article presents three eye-tracking experiments using over a dozen custom-built web pages to better understand how digital ad clutter affects consumers’ viewing of digital ads. Across experiments, the authors show that increased clutter led consumers to allocate more attention to the overall advertising space and adjust how they distribute viewership across ad positions. A complementary survey reveals that clutter also reduced ad memory and recall for individual ads. The authors discuss the implications for advertisers and publishers regarding ad pricing and placement in crowded digital environments.",
   "url": "https://doi.org/10.1177/00222437261498868",
   "first_seen": "2026-10-30T16:35:54Z"
  },
