@@ -1,5 +1,32 @@
 [
  {
+  "id": "W7154971555",
+  "title": "Nicknaming Strategies for Autonomous Products",
+  "journal": "Journal of Consumer Research",
+  "date": "2026-12-23",
+  "abstract": "As autonomous products increasingly take over tasks and decisions, questions arise about how consumers can maintain a sense of control over these products. This research examines nicknaming strategies for autonomous products as ways to increase perceived control and improve attitudes. A field survey and an analysis of web-scraped reviews show that consumer-created nicknaming (e.g., a consumer gives their robot vacuum the nickname “Robbie”) is positively associated with attitudes. Seven preregistered experiments show that nicknaming causally improves attitudes, with perceived control as one of several underlying mechanisms. The effect differs from that of anthropomorphizing the product or customizing its appearance (e.g., color). Importantly for managers, consumer-selected nicknaming (a consumer selects from a predefined list of nicknames) yields similar benefits to consumer-created nicknaming, whereas company-created nicknaming (the company assigns a nickname) produces weaker and less reliable benefits. In line with a control account, the nicknaming effect is attenuated for conventional (vs. autonomous) products and when nicknames signal high power (e.g., “Boss”) rather than low power (e.g., “Assistant”). These findings contribute to consumer research on new technologies and nicknaming and provide firms with a simple tool for marketing autonomous products.",
+  "url": "https://doi.org/10.1093/jcr/ucag045",
+  "first_seen": "2026-12-24T13:01:21Z"
+ },
+ {
+  "id": "W7254209191",
+  "title": "EXPRESS: The Triumph of Diversity: The Benefits of Emotional Diversity in Online Reviews",
+  "journal": "Journal of Marketing Research",
+  "date": "2026-12-22",
+  "abstract": "Online reviews often contain multiple emotional expressions, yet little is known about how the diversity of these expressions shapes consumer responses. Drawing on the Emotions as Social Information (EASI) model, this research proposes that emotional diversity serves as a social signal of reviewer sincerity and effort, increasing perceived review helpfulness and downstream consumer responses. Across large-scale field analyses and controlled experiments, emotionally diverse reviews are perceived as more helpful and exert greater influence on consumer behavior, including purchase intention and add-to-cart behavior. These effects are stronger when emotional expressions are grounded in human experience, as in organic rather than solicited reviews, and are attenuated when reviews are perceived to involve AI assistance. A final two-stage intervention study shows that a simple prompt can increase emotional diversity without changing consumers’ underlying evaluations, and that prompt-induced emotional diversity enhances perceived helpfulness and subsequently increases purchase intention. The findings identify emotional diversity as a consequential and actionable feature of consumer-generated content.",
+  "url": "https://doi.org/10.1177/00222437261521935",
+  "first_seen": "2026-12-24T13:01:21Z"
+ },
+ {
+  "id": "W7254209789",
+  "title": "EXPRESS: Understanding Virtual Influencer Humanness: Scale Development and Impacts on Consumer Engagement and Brand Endorsement",
+  "journal": "Journal of Interactive Marketing",
+  "date": "2026-12-22",
+  "abstract": "Virtual influencers (VIs) are transforming influencer marketing, yet little is known about how consumers evaluate their humanness or how these perceptions shape consumer engagement and persuasion. This paper addresses these questions through a multi-method approach. First, we analyze thousands of social media comments on VI posts and draw on anthropomorphism research to identify the dimensions consumers use to evaluate VIs’ perceived humanness. Building on these insights, Study 1 develops and validates the VI Humanness Scale, a multidimensional measure capturing surface-level humanness (appearance and behavioral realism) and internal/inferred humanness (mental state and warmth). Studies 2a, 2b, and 2c apply this scale to examine how perceived humanness influences consumer responses. The results show that consumers place greater weight on inferred human qualities than on visible realism cues: mental state and warmth are stronger predictors of consumer engagement and brand endorsement than appearance and behavioral realism. Greater perceived humanness increases consumer engagement, although its positive effect on brand endorsement diminishes at higher levels of perceived humanness. VI endorsements are also more effective for lesser-known brands and in low-involvement consumer purchase contexts. Overall, the findings offer a multidimensional framework distinguishing surface-level from inferred VI humanness and demonstrate how these dimensions shape consumer behavior.",
+  "url": "https://doi.org/10.1177/10949968261520977",
+  "first_seen": "2026-12-24T13:01:21Z"
+ },
+ {
   "id": "W7253547151",
   "title": "Unsettled Opportunity: The Frontlines as Strategic Asset",
   "journal": "Journal of Service Research",
