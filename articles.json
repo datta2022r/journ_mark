@@ -1,5 +1,14 @@
 [
  {
+  "id": "W7214953841",
+  "title": "Brand-Neutral Content Marketing and Endogenous Search Prominence",
+  "journal": "Marketing Science",
+  "date": "2026-12-28",
+  "abstract": "Brand-neutral content marketing can make a firm consumers’ first search destination, even as rivals use brand-specific information to compete for those consumers. This study shows how consumer information needs and rival pricing jointly determine the value of this early position and firms’ incentives to adopt content marketing.",
+  "url": "https://doi.org/10.1287/mksc.2023.0558",
+  "first_seen": "2026-10-30T16:35:54Z"
+ },
+ {
   "id": "W7254781731",
   "title": "EXPRESS: Who Should Advocate after a Brand Transgression? Organization versus Employee Advocacy and Consumer Responses",
   "journal": "Journal of Interactive Marketing",
@@ -1620,15 +1629,6 @@
   "first_seen": "2026-10-30T16:35:54Z"
  },
  {
-  "id": "W7214953841",
-  "title": "Brand-Neutral Content Marketing and Endogenous Search Prominence",
-  "journal": "Marketing Science",
-  "date": "2026-09-30",
-  "abstract": "Brand-neutral content marketing attracts consumers by addressing category-level needs without directly promoting the brand. Although this may position a firm as consumers’ first point of inquiry, it leaves consumers only partially informed about brand fit. Rivals can exploit this gap by providing brand-specific information. Using a game-theoretic framework, we examine when content marketing generates endogenous search prominence and how the resulting search dynamics shape competitive communication strategies. We show that content marketing can provide a counterintuitive competitive edge: by shaping the information structure of consumer search, it influences rival pricing incentives, giving rise to asymmetric communication equilibria sustained by an information–exploitation tradeoff that governs profit allocation between the prominent gatekeeper and the non-prominent follower. When prices cannot be credibly committed, exploitation permanently dominates and content marketing becomes the unique equilibrium strategy. Brand strength and appeal breadth further determine which firm adopts content marketing.",
-  "url": "https://doi.org/10.1287/mksc.2023.0558",
-  "first_seen": "2026-10-30T16:35:54Z"
- },
- {
   "id": "W7214980150",
   "title": "Balancing Originality and Strategy: The 4A Modes Framework of Human-AI Collaboration in Advertising Creativity",
   "journal": "Journal of Advertising",
@@ -1828,10 +1828,10 @@
  },
  {
   "id": "W7213254140",
-  "title": "EXPRESS: EV Charging Availability and Grocery Store Performance",
+  "title": "Electric Vehicle Charging Availability and Grocery Store Performance",
   "journal": "Journal of Marketing Research",
   "date": "2026-09-16",
-  "abstract": "Grocery retailers are well-positioned to help address the shortage of EV charging infrastructure but seek insight on the implications for store performance. They lack clarity on the revenue impact of EV charging availability on their parking lots, the underlying mechanisms, and the conditions under which the effect is more pronounced. Drawing on a dataset of over 300 stores of a leading German grocery chain and utilizing a staggered Difference-in-Differences quasi-experimental design, the authors show that EV charging availability increases revenues by 3.4%. Market expansion alone cannot fully explain the effect as the authors find significant evidence for market stealing. They further find that the increase is due to more transactions, not to changes in basket size. The largest increase materializes during off-peak weekend hours. They identify several attitudinal (perceived impulsiveness, storability) and behavioral (penetration, purchase frequency) category characteristics that explain where the revenue increase comes from and provide insights into the role of various store (surface-to-parking ratio, management type) and market (e.g., local competition, apartment-to-house ratio, neighborhood wealth) characteristics. Guidance for store managers interested in increasing the benefits of having EV charging on their premises and chain managers supervising the roll-out throughout their store network is provided.",
+  "abstract": "Grocery retailers are well positioned to help address the shortage of electric vehicle (EV) charging infrastructure but seek insight on the implications for store performance. They lack clarity on the revenue impact of EV charging availability on their parking lots, the underlying mechanisms, and the conditions under which the effect is more pronounced. Drawing on a dataset of over 300 stores of a leading German grocery chain and utilizing a staggered difference-in-differences quasi-experimental design, the authors show that EV charging availability increases revenues by 3.4%. Market expansion alone cannot fully explain the effect as the authors find significant evidence for market stealing. They further find that the increase is due to more transactions, not to changes in basket size. The largest increase materializes during off-peak weekend hours. They identify several attitudinal (perceived impulsiveness, storability) and behavioral (penetration, purchase frequency) category characteristics that explain where the revenue increase comes from and provide insights into the role of various store (surface-to-parking ratio, management type) and market (e.g., local competition, apartment-to-house ratio, neighborhood wealth) characteristics. Guidance for store managers interested in increasing the benefits of having EV charging on their premises and chain managers supervising the rollout throughout their store network is provided.",
   "url": "https://doi.org/10.1177/00222437261491290",
   "first_seen": "2026-10-30T16:35:54Z"
  },
